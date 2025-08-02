@@ -1,0 +1,8 @@
+/* Globale Styles für die Lernplattform. Tailwind übernimmt den Großteil des Designs. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply antialiased;
+}

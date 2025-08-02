@@ -1,0 +1,43 @@
+---
+title: "Kapitel 12 – Kommunikation in Computernetzen"
+xp: 100
+quiz:
+  - question: "Wie viele Schichten umfasst das OSI‑Referenzmodell?"
+    answers:
+      - "4"
+      - "7"
+      - "10"
+    correct: 1
+  - question: "Was unterscheidet TCP von UDP?"
+    answers:
+      - "TCP garantiert die zuverlässige Übertragung, UDP ist verbindungslos und schneller"
+      - "UDP verschlüsselt Daten, TCP nicht"
+      - "TCP funktioniert nur über WLAN, UDP nur über Kabel"
+    correct: 0
+  - question: "Wofür wird das Domain Name System (DNS) genutzt?"
+    answers:
+      - "Zur Auflösung von Domainnamen in IP‑Adressen"
+      - "Zur Verschlüsselung von E‑Mails"
+      - "Zur Erhöhung der Bildschirmauflösung"
+    correct: 0
+---
+
+## TL;DR
+
+Dieses Kapitel vertieft die Kommunikation in Computernetzen. Im Mittelpunkt steht das OSI‑Modell mit seinen sieben Schichten, die jeweils bestimmte Aufgaben – von der physikalischen Übertragung bis zur Anwendung – erfüllen. Anhand von Beispielen wird erklärt, wie Protokolle wie HTTP oder FTP auf diesen Ebenen arbeiten und warum standardisierte Schnittstellen wichtig sind. Sie erfahren, wie automatische IP‑Adressierung funktioniert und was hinter dem TCP/IP‑Protokoll‑Stack steckt. Veranschaulicht wird der Unterschied zwischen verbindungsorientierten und verbindungslosen Diensten. Am Ende verstehen Sie, wie Datenpakete zuverlässig durch ein Netzwerk gelangen.
+
+## Einführung
+
+Daten reisen durch mehrere Ebenen, bevor sie bei dir ankommen. Stell dir das OSI‑Modell als Zwiebel vor – **Layer‑Larry**, ein frierender Zwiebelschalen‑Geist, bewegt sich von der physischen Schicht bis zur Anwendung. Jede Schicht hat ihre Aufgabe, und wenn dir kalt wird, bist du wahrscheinlich unten im Physical Layer.
+
+<Sidekick name="Layer-Larry" joke="Brrr … warum ist es in der physikalischen Schicht immer so kalt?"/>
+
+### Beispiele
+
+* **HTTP auf der Anwendungsschicht**: Wenn du eine Website aufrufst, sendet dein Browser eine HTTP‑Anfrage. Diese wandert durch Transport‑ und Netzwerkschichten, bevor sie als elektrische Signale durch Kabel oder Funk läuft.
+* **TCP vs. UDP**: Beim Video‑Streaming verwendet man oft UDP – Verluste sind akzeptabel, solange das Bild flüssig bleibt. Beim Download einer Datei bevorzugst du TCP, damit kein Bit verloren geht.
+
+### Did‑You‑Know?
+
+Das OSI‑Modell ist ein theoretisches Referenzmodell aus den 1980er‑Jahren. In der Praxis dominiert heute der TCP/IP‑Stack, aber das OSI‑Modell hilft, Funktionen und Protokolle besser einzuordnen.
+
